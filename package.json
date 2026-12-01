@@ -1,0 +1,17 @@
+{
+  "name": "mrpack-to-zip",
+  "version": "1.0.0",
+  "description": "Convert a Modrinth .mrpack modpack into a normal ZIP with every mod downloaded. Works for launchers and servers.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": { "mrpack-to-zip": "bin/cli.js" },
+  "files": ["src", "bin"],
+  "scripts": {
+    "test": "node --test test/convert.test.js"
+  },
+  "keywords": ["minecraft", "modrinth", "mrpack", "modpack", "curseforge", "zip", "minecraft-server"],
+  "homepage": "https://mctoolbox.net/mrpack-to-zip",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "dependencies": { "jszip": "^3.10.1" }
+}
