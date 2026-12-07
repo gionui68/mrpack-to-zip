@@ -82,6 +82,8 @@ npm test
 
 Part of [MC Toolbox](https://mctoolbox.net): free Minecraft tools such as a [crash report analyzer](https://mctoolbox.net/crash-report-analyzer), command generators, schematics and pixel art patterns.
 
+Every tool, grouped by task, is listed in [Awesome Minecraft Online Tools](https://github.com/gionui68/awesome-minecraft-online-tools).
+
 ## License
 
 MIT
